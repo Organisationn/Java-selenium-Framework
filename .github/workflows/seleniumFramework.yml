@@ -19,4 +19,4 @@ jobs:
         distribution: 'temurin'
 
     - name: Run Tests
-      run: mvn clean test
+      run: cd selenium-framework && mvn clean test

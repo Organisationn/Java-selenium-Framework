@@ -10,12 +10,12 @@ public class HomePage extends BasePage{
     }
 
     By ddDepartureCity = By.name("fromPort");
-    By ddDesctinationCity = By.name("toPort");
+    By ddDestinationCity = By.name("toPort");
     By btnFindFlights = By.cssSelector("input[value='Find Flights']");
 
     public void selectCities(){
         selectByValue(ddDepartureCity,"Boston");
-        selectByValue(ddDesctinationCity,"New York");
+        selectByValue(ddDestinationCity,"New York");
     }
     public void clickFindFlights(){
         clickElement(btnFindFlights);

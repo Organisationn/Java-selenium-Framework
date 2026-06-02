@@ -20,7 +20,6 @@ public class PurchaseTest extends BaseTest{
         flight.clickChooseFlight("VA43");
 
         //Read data from excel and fill the form
-        // String[] data = ExcelUtil.getTestData("src/test/resources/testdata.xlsx", "Sheet1");
         purchase.fillPassengerDetails(name,address,city,state,zip,cardNum,month,year,cardName);
         purchase.clickPurchaseFlight();
 

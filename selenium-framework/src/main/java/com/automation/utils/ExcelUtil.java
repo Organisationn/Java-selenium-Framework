@@ -4,7 +4,6 @@ import org.apache.poi.xssf.usermodel.*;
 import java.io.FileInputStream;
 
 public class ExcelUtil {
-
     public static Object[][] getTestData(String filePath, String sheetName) {
         try {
             FileInputStream fis = new FileInputStream(filePath);
@@ -18,7 +17,7 @@ public class ExcelUtil {
 
             for (int i = 1; i < rowCount; i++) { // skip header
                 XSSFRow row = sheet.getRow(i);
-                for (int j = 0; j < colCount; j++) {
+                for (int j = 0; j < colCount; j++) {//index based . 10 col means 0 to  9
                     data[i - 1][j] = row.getCell(j).toString();
                 }
             }

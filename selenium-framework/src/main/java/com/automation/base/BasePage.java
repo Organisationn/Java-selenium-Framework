@@ -26,7 +26,7 @@ public class BasePage {
    protected void enterText(By locator, String text){
     waitForElement(locator).sendKeys(text);
    }
-   protected void selectByValue(By locator,String  value){
+   protected void selectByValue(By locator,String value){
     Select  sct = new Select(waitForElement(locator));
     sct.selectByValue(value);
    }
